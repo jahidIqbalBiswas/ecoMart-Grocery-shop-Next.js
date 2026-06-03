@@ -1,0 +1,4 @@
+- [ ] Fix build risk: add missing icon imports in `src/components/Footer.tsx`.
+- [ ] Add missing route: create `src/app/track-order/page.tsx` that reads `localStorage["ekomart-orders"]` and displays order status by `orderId` (and optional `email`).
+- [ ] Fix deep-linking: make `/shop?product=...` open the actual variant-selection modal (not a hidden ProductCard placeholder).
+- [ ] Run `npm run build` to verify TypeScript/Next compilation.
